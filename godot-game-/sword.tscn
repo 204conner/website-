@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://by5wg4k7kn6fq"]
+
+[ext_resource type="Texture2D" uid="uid://b60xxk61ful2k" path="res://sword.png" id="1_74bdg"]
+
+[node name="Sword" type="Sprite2D" unique_id=501833670]
+position = Vector2(191, 71)
+scale = Vector2(0.07031251, 0.069335915)
+texture = ExtResource("1_74bdg")

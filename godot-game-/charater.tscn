@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ccp3ctkcwmjs3"]
+
+[ext_resource type="Script" uid="uid://fm6xub55skaa" path="res://charater.gd" id="1_kk55n"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rmc5g"]
+radius = 5.0
+height = 20.0
+
+[node name="CharacterBody 2D" type="CharacterBody2D" unique_id=693774350]
+rotation = 1.5707964
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("1_kk55n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=107704379]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_rmc5g")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1867949302]
+rotation = 1.5707964
+zoom = Vector2(3, 3)
