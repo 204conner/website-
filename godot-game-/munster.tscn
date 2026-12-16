@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bsm0ts0t6gtaa"]
+
+[ext_resource type="Texture2D" uid="uid://w6261xgo66ug" path="res://munster.png" id="1_52qho"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_52qho"]
+size = Vector2(7, 15)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7k104"]
+radius = 17.0
+
+[node name="munster" type="RigidBody2D" unique_id=1458695235]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=446877944]
+scale = Vector2(0.03, 0.03)
+texture = ExtResource("1_52qho")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=443447294]
+position = Vector2(-1.5, -2.5)
+shape = SubResource("RectangleShape2D_52qho")
+
+[node name="CollectionArea" type="Area2D" parent="." unique_id=1384768056]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollectionArea" unique_id=141891690]
+shape = SubResource("CircleShape2D_7k104")
